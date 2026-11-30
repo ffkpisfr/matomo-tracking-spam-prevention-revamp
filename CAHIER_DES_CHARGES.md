@@ -18,7 +18,7 @@ Version 2, corrigée après la relecture critique (Red Team) du 25/11/2026.
   - le fichier zip s'installe à neuf par copie du dossier.
 - **Livré dans le dépôt** : `dist/TrackingSpamRules-0.3.0.zip`, `INSTALLATION.md`, `docs/pitch-matomo.md` (note de présentation en anglais pour Matomo), captures d'écran.
 - **Laissé à Matomo** (modules et corrections des sections 7 et 8 non réalisés) : courriel du lundi, retour automatique en observation, annotation au blocage, réinjection, tenue de charge, file d'attente des visites, normes de code.
-- **Non vérifié** : installation sur le Matomo de Fred ; dépôt du zip depuis l'interface ; calcul du pays avec une vraie adresse chinoise (seule la langue du navigateur a servi aux essais).
+- **Non vérifié** : activation et premier usage sur le Matomo de Fred (le dépôt du zip 0.3.0 depuis l'interface y a réussi le 30/11/2026) ; calcul du pays avec une vraie adresse chinoise (seule la langue du navigateur a servi aux essais).
 
 ## Ce que la V1 ne fait pas
 

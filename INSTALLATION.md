@@ -13,8 +13,7 @@ Le fichier à installer est `dist/TrackingSpamRules-0.3.0.zip`.
 1. Une seule fois, sur le serveur, ouvrez le fichier `config/config.ini.php` de Matomo et ajoutez,
    dans la section `[General]`, la ligne : `enable_plugin_upload = 1`
 2. Dans Matomo : Administration, puis la page des plugins. Un bouton de dépôt de fichier de plugin y apparaît
-   une fois le réglage activé : envoyez le fichier zip. (Cette option n'a pas été essayée sur le Matomo d'essai,
-   seule l'option A l'a été.)
+   une fois le réglage activé : envoyez le fichier zip. (Option vérifiée le 30/11/2026 sur un Matomo 6 réel.)
 3. Activez le plugin.
 
 Ce réglage reste ouvert tant que vous ne remettez pas la ligne à 0. Protégez votre compte par une double authentification.
@@ -29,5 +28,9 @@ Ce réglage reste ouvert tant que vous ne remettez pas la ligne à 0. Protégez 
 
 ## En cas de problème
 
+- Matomo affiche « l'action a échoué en raison d'un contrôle de sécurité » pendant le dépôt du fichier ou l'activation :
+  ce message vient de Matomo, pas du plugin. Rechargez la page des plugins et refaites l'action une seule fois.
+  Si l'erreur revient à chaque essai, activez le plugin en ligne de commande depuis le dossier de Matomo :
+  `./console plugin:activate TrackingSpamRules`
 - Désactivez le plugin dans Administration, Système, Plugins : le suivi redevient exactement comme avant.
 - Avant une mise à jour de Matomo, désactivez le plugin ; réactivez-le ensuite et regardez le témoin « État du plugin ».
